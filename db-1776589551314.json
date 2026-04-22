@@ -1,0 +1,70 @@
+{
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Spice Garden",
+      "email": "spicegarden@gmail.com",
+      "address": "Connaught Place, Delhi"
+    },
+    {
+      "id": 2,
+      "name": "Royal Biryani House",
+      "email": "royalbiryani@gmail.com",
+      "address": "Lucknow, Uttar Pradesh"
+    },
+    {
+      "id": 3,
+      "name": "Tandoori Flames",
+      "email": "tandoori@gmail.com",
+      "address": "Noida Sector 18, UP"
+    },
+    {
+      "id": 4,
+      "name": "Green Leaf Cafe",
+      "email": "greenleaf@gmail.com",
+      "address": "Gurgaon Cyber Hub, Haryana"
+    },
+    {
+      "id": 5,
+      "name": "Urban Food Court",
+      "email": "urbanfood@gmail.com",
+      "address": "Greater Noida, UP"
+    },
+    {
+      "id": 6,
+      "name": "The Curry Point",
+      "email": "currypoint@gmail.com",
+      "address": "Ghaziabad, UP"
+    },
+    {
+      "id": 7,
+      "name": "Desi Tadka",
+      "email": "desitadka@gmail.com",
+      "address": "Kanpur, Uttar Pradesh"
+    },
+    {
+      "id": 8,
+      "name": "Food Fiesta",
+      "email": "foodfiesta@gmail.com",
+      "address": "Jaipur, Rajasthan"
+    },
+    {
+      "id": 9,
+      "name": "Masala Junction",
+      "email": "masalajunction@gmail.com",
+      "address": "Chandigarh"
+    },
+    {
+      "id": 10,
+      "name": "Flavours Hub",
+      "email": "flavourshub@gmail.com",
+      "address": "Agra, Uttar Pradesh"
+    },
+    {
+      "name": "HS",
+      "email": "hs@gmail.com",
+      "address": "Varanasi, Uttar Pradesh",
+      "id": 11
+    }
+  ]
+}
